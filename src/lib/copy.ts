@@ -1,0 +1,63 @@
+export type Lang = "en" | "ar";
+
+const en = {
+  title: "Happy New Year 2027 | Alphaa",
+  happy: "Happy New Year",
+  tagline: ["Spin the gift box and", "win amazing rewards!"],
+  start: "Let’s Get Started!",
+  intro: "Enter your details to discover your special gift",
+  name: "Your Name",
+  email: "Work Email",
+  hint: "One gift for each email",
+  country: "Select Your Country",
+  egypt: "Egypt",
+  uae: "UAE",
+  otherOption: "Other country",
+  other: "Type or choose your country",
+  reveal: "Reveal My Gift",
+  opening: "Opening your gift…",
+  yourGift: "Your gift",
+  repeat: "This email already has its gift",
+  menu: "Menu",
+  switchTo: "العربية",
+  box: "Gift box",
+  errors: {
+    name: "Please enter your name",
+    email: "Please enter a valid email",
+    other: "Please enter your country",
+  },
+  failed: "We couldn’t open your gift. Please try again.",
+  busy: "Many people are opening gifts right now. Please try again in a moment.",
+};
+
+const ar: typeof en = {
+  title: "سنة جديدة سعيدة 2027 | Alphaa",
+  happy: "سنة جديدة سعيدة",
+  tagline: ["لِفّ صندوق الهدايا", "واربح جوائز رائعة!"],
+  start: "هيا نبدأ!",
+  intro: "أدخل بياناتك لتكتشف هديتك المميزة",
+  name: "الاسم",
+  email: "إيميل العمل",
+  hint: "هدية واحدة لكل إيميل",
+  country: "اختر دولتك",
+  egypt: "مصر",
+  uae: "الإمارات",
+  otherOption: "دولة أخرى",
+  other: "اكتب دولتك أو اخترها",
+  reveal: "اكشف هديتي",
+  opening: "جارٍ فتح هديتك…",
+  yourGift: "هديتك",
+  repeat: "هذا الإيميل حصل على هديته من قبل",
+  menu: "القائمة",
+  switchTo: "English",
+  box: "صندوق الهدايا",
+  errors: {
+    name: "من فضلك اكتب اسمك",
+    email: "من فضلك اكتب إيميل صحيح",
+    other: "من فضلك اكتب دولتك",
+  },
+  failed: "لم نتمكن من فتح هديتك. حاول مرة أخرى.",
+  busy: "عدد كبير يفتح الهدايا الآن. حاول مرة أخرى بعد لحظات.",
+};
+
+export const copy = { en, ar };
